@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Toko Khanza | SMPN 90 Jakarta</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND DECORATION -->
+    <div class="bg-circle circle-1"></div>
+    <div class="bg-circle circle-2"></div>
+
+    <!-- HEADER -->
+ <header>
+    <div class="header-logo">
+        <img src="/assets/logo-90.png" alt="Logo SMPN 90 Jakarta">
+    </div>
+
+    <div class="header-text">
+        <h1>🛒 Toko Khanza</h1>
+        <p>SMPN 90 Jakarta</p>
+    </div>
+</header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <button
+            class="nav-btn active"
+            onclick="showPage('dashboard')"
+        >
+            🏠
+            <span>Dashboard</span>
+        </button>
+
+        <button
+            class="nav-btn"
+            onclick="showPage('barang')"
+        >
+            📦
+            <span>Data Barang</span>
+        </button>
+
+        <button
+            class="nav-btn"
+            onclick="showPage('penjualan')"
+        >
+            🛒
+            <span>Penjualan</span>
+        </button>
+
+        <button
+            class="nav-btn"
+            onclick="showPage('rekap')"
+        >
+            📊
+            <span>Rekap</span>
+        </button>
+
+    </nav>
+
+
+    <main class="container">
+
+
+        <!-- ========================= -->
+        <!-- DASHBOARD -->
+        <!-- ========================= -->
+
+        <section
+            id="dashboard"
+            class="page"
+        >
+
+            <div class="page-title">
+
+                <div>
+                    <p class="eyebrow">
+                        SELAMAT DATANG 👋
+                    </p>
+
+                    <h2>Dashboard Toko</h2>
+
+                    <p>
+                        Kelola barang dan transaksi Toko Khanza
+                        dengan mudah.
+                    </p>
+                </div>
+
+                <div class="dashboard-icon">
+                    🛍️
+                </div>
+
+            </div>
+
+
+            <div class="cards">
+
+                <div class="card blue">
+
+                    <div class="card-icon">
+                        📦
+                    </div>
+
+                    <div>
+                        <p>Total Barang</p>
+                        <h3 id="totalBarang">0</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="card cyan">
+
+                    <div class="card-icon">
+                        📊
+                    </div>
+
+                    <div>
+                        <p>Total Stok</p>
+                        <h3 id="totalStok">0</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="card purple">
+
+                    <div class="card-icon">
+                        🧾
+                    </div>
+
+                    <div>
+                        <p>Total Transaksi</p>
+                        <h3 id="totalTransaksi">0</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="card green">
+
+                    <div class="card-icon">
+                        💰
+                    </div>
+
+                    <div>
+                        <p>Total Pendapatan</p>
+                        <h3 id="totalPendapatan">
+                            Rp0
+                        </h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="welcome-box">
+
+                <div class="welcome-icon">
+                    💙
+                </div>
+
+                <div>
+
+                    <h3>
+                        Toko Khanza
+                    </h3>
+
+                    <p>
+                        Sistem kasir sederhana untuk
+                        mengelola barang, penjualan,
+                        stok, dan rekap transaksi.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- DATA BARANG -->
+        <!-- ========================= -->
+
+        <section
+            id="barang"
+            class="page hidden"
+        >
+
+            <div class="page-title">
+
+                <div>
+                    <p class="eyebrow">
+                        INVENTARIS
+                    </p>
+
+                    <h2>📦 Data Barang</h2>
+
+                    <p>
+                        Tambahkan dan kelola barang toko.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="form-card">
+
+                <div class="form-header">
+
+                    <h3>
+                        ➕ Tambah Barang
+                    </h3>
+
+                    <span>
+                        Data Barang
+                    </span>
+
+                </div>
+
+
+                <form id="formBarang">
+
+                    <div class="form-grid">
+
+                        <div class="input-group">
+
+                            <label>
+                                Kode Barang
+                            </label>
+
+                            <input
+                                type="text"
+                                id="kode"
+                                placeholder="Contoh: BRG001"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label>
+                                Nama Barang
+                            </label>
+
+                            <input
+                                type="text"
+                                id="nama"
+                                placeholder="Contoh: Indomie Goreng"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label>
+                                Kategori
+                            </label>
+
+                            <input
+                                type="text"
+                                id="kategori"
+                                placeholder="Contoh: Makanan"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label>
+                                Harga Beli
+                            </label>
+
+                            <input
+                                type="number"
+                                id="hargaBeli"
+                                placeholder="2500"
+                                min="0"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label>
+                                Harga Jual
+                            </label>
+
+                            <input
+                                type="number"
+                                id="hargaJual"
+                                placeholder="3500"
+                                min="0"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label>
+                                Stok Awal
+                            </label>
+
+                            <input
+                                type="number"
+                                id="stok"
+                                placeholder="50"
+                                min="0"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label>
+                                Satuan
+                            </label>
+
+                            <input
+                                type="text"
+                                id="satuan"
+                                placeholder="pcs / botol / kg"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="primary-btn"
+                    >
+                        ➕ Tambah Barang
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <div class="table-card">
+
+                <div class="table-header">
+
+                    <div>
+                        <h3>
+                            📋 Daftar Barang
+                        </h3>
+
+                        <p>
+                            Semua barang yang tersimpan
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>No</th>
+                                <th>Kode</th>
+                                <th>Nama</th>
+                                <th>Kategori</th>
+                                <th>Harga Jual</th>
+                                <th>Stok</th>
+                                <th>Satuan</th>
+                                <th>Aksi</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="tabelBarang"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- PENJUALAN -->
+        <!-- ========================= -->
+
+        <section
+            id="penjualan"
+            class="page hidden"
+        >
+
+            <div class="page-title">
+
+                <div>
+
+                    <p class="eyebrow">
+                        KASIR
+                    </p>
+
+                    <h2>🛒 Penjualan</h2>
+
+                    <p>
+                        Pilih barang dan proses transaksi.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="cashier-grid">
+
+
+                <!-- PILIH BARANG -->
+
+                <div class="form-card">
+
+                    <div class="form-header">
+
+                        <h3>
+                            🛍️ Pilih Barang
+                        </h3>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Barang
+                        </label>
+
+                        <select id="pilihBarang"></select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Jumlah
+                        </label>
+
+                        <input
+                            type="number"
+                            id="jumlahJual"
+                            value="1"
+                            min="1"
+                        >
+
+                    </div>
+
+
+                    <button
+                        class="primary-btn"
+                        onclick="tambahKeKeranjang()"
+                    >
+                        🛒 Tambah ke Keranjang
+                    </button>
+
+                </div>
+
+
+                <!-- PEMBAYARAN -->
+
+                <div class="payment-card">
+
+                    <div class="payment-icon">
+                        💳
+                    </div>
+
+                    <p>
+                        TOTAL BELANJA
+                    </p>
+
+                    <h2 id="totalBelanja">
+                        Rp0
+                    </h2>
+
+                    <div class="input-group">
+
+                        <label>
+                            Uang Pembayaran
+                        </label>
+
+                        <input
+                            type="number"
+                            id="uangBayar"
+                            placeholder="Masukkan uang"
+                            oninput="hitungKembalian()"
+                        >
+
+                    </div>
+
+
+                    <div class="change-box">
+
+                        <span>
+                            Kembalian
+                        </span>
+
+                        <strong id="kembalian">
+                            Rp0
+                        </strong>
+
+                    </div>
+
+
+                    <button
+                        class="pay-btn"
+                        onclick="prosesPenjualan()"
+                    >
+                        💰 Proses Penjualan
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- KERANJANG -->
+
+            <div class="table-card">
+
+                <div class="table-header">
+
+                    <div>
+
+                        <h3>
+                            🛒 Keranjang Belanja
+                        </h3>
+
+                        <p>
+                            Barang yang akan diproses
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>No</th>
+                                <th>Barang</th>
+                                <th>Harga</th>
+                                <th>Jumlah</th>
+                                <th>Subtotal</th>
+                                <th>Aksi</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="keranjang"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- REKAP -->
+        <!-- ========================= -->
+
+        <section
+            id="rekap"
+            class="page hidden"
+        >
+
+            <div class="page-title">
+
+                <div>
+
+                    <p class="eyebrow">
+                        LAPORAN
+                    </p>
+
+                    <h2>📊 Rekap Penjualan</h2>
+
+                    <p>
+                        Riwayat seluruh transaksi Toko Khanza.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="table-card">
+
+                <div class="table-header">
+
+                    <div>
+
+                        <h3>
+                            🧾 Semua Transaksi
+                        </h3>
+
+                        <p>
+                            Data penjualan yang telah dilakukan
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>No</th>
+                                <th>Tanggal</th>
+                                <th>Barang</th>
+                                <th>Total</th>
+                                <th>Bayar</th>
+                                <th>Kembalian</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="tabelRekap"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            🛒 <strong>Toko Khanza</strong>
+        </p>
+
+        <span>
+            SMPN 90 Jakarta • Aplikasi TIK
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

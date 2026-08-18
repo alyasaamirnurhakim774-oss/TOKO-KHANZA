@@ -1,0 +1,13 @@
+{
+  "name": "toko-khanza",
+  "version": "1.0.0",
+  "description": "Aplikasi Toko Kelontong Toko Khanza",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7"
+  }
+}
